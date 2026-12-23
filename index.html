@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inayat Arshad · Communications Engineering &amp; Data Science</title>
+<title>Inayat Arshad · Trustworthy AI &amp; NLP</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -6 112 112' width='64' height='64'%3E%3Crect x='-6' y='-6' width='112' height='112' rx='26' fill='%23F4F2EE'/%3E%3Cline x1='18' y1='88' x2='6' y2='46' stroke='%2323253A' stroke-width='1.1' stroke-linecap='round'/%3E%3Cline x1='6' y1='46' x2='30' y2='10' stroke='%2323253A' stroke-width='1.1' stroke-linecap='round'/%3E%3Cline x1='30' y1='10' x2='91' y2='50' stroke='%2323253A' stroke-width='1.1' stroke-linecap='round'/%3E%3Cline x1='6' y1='46' x2='70' y2='94' stroke='%2323253A' stroke-width='1.1' stroke-linecap='round'/%3E%3Cline x1='18' y1='88' x2='64' y2='6' stroke='%2323253A' stroke-width='1.1' stroke-linecap='round'/%3E%3Cline x1='6' y1='46' x2='91' y2='50' stroke='%2323253A' stroke-width='1.1' stroke-linecap='round'/%3E%3Cline x1='30' y1='10' x2='64' y2='6' stroke='%2323253A' stroke-width='3.4' stroke-linecap='round'/%3E%3Cline x1='64' y1='6' x2='91' y2='50' stroke='%2323253A' stroke-width='3.4' stroke-linecap='round'/%3E%3Cline x1='91' y1='50' x2='70' y2='94' stroke='%2323253A' stroke-width='3.4' stroke-linecap='round'/%3E%3Cline x1='70' y1='94' x2='18' y2='88' stroke='%2323253A' stroke-width='3.4' stroke-linecap='round'/%3E%3Ccircle cx='30' cy='10' r='4' fill='%2323253A'/%3E%3Ccircle cx='64' cy='6' r='4' fill='%2323253A'/%3E%3Ccircle cx='91' cy='50' r='4' fill='%2323253A'/%3E%3Ccircle cx='70' cy='94' r='4' fill='%2323253A'/%3E%3Ccircle cx='18' cy='88' r='4' fill='%2323253A'/%3E%3Ccircle cx='6' cy='46' r='4' fill='%2323253A'/%3E%3Crect x='30' y='34' width='44' height='34' fill='%23F4F2EE'/%3E%3Ctext x='52' y='62' text-anchor='middle' font-family='Manrope,Arial,Helvetica,sans-serif' font-weight='800' font-size='30' letter-spacing='-1' fill='%2323253A'%3EIn.%3C/text%3E%3C/svg%3E">
-<meta name="description" content="Inayat Arshad: AI/ML engineer working where machine learning meets constrained networks. Federated learning on edge boards, explainable AI, communications and data science.">
+<meta name="description" content="Inayat Arshad: computer science graduate researching multilingual NLP, speech robustness and trustworthy AI, building Urdu language resources, evaluation tools and production AI systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+Double+Pica:ital@0;1&family=IM+Fell+English+SC&family=Old+Standard+TT:ital@0;1&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=IBM+Plex+Mono:wght@300;400&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -477,6 +477,19 @@
   .xp ul li strong{font-weight:600;color:var(--ink)}
   .pi b{font-weight:600;color:var(--ink)}
   .when span,.s-num,.aside,.note,.metrics span,.stat .k{color:rgba(35,37,58,.78)}
+  /* content additions: thesis line, wide closing article */
+  .thesis{margin-top:16px;font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.35;color:rgba(35,37,58,.9)}
+  .thesis span{display:block;font-family:var(--mono);font-style:normal;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ember);margin-bottom:6px}
+  .grade a{color:inherit;text-decoration-color:rgba(224,102,47,.5);text-underline-offset:3px}
+  .org a+a{margin-left:0}
+  .pubs p{color:rgba(35,37,58,.86)}
+  .pubs p b{font-weight:600;color:var(--ink)}
+  .grid3 .plain{margin-top:22px}
+  @media (min-width:901px){
+    .press .pc:last-child{grid-column:span 2;flex-direction:row}
+    .press .pc:last-child .im{flex:1.25;aspect-ratio:auto;min-height:100%}
+    .press .pc:last-child .tx{flex:1;justify-content:center;padding:30px}
+  }
   /* ============ library (from handoff) ============ */
 .library{font-family:var(--text)}
 .library,.reader,.mini-shelf{
@@ -544,6 +557,8 @@
   padding:calc(env(safe-area-inset-top,0px) + 22px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 40px) max(16px,env(safe-area-inset-left,0px));
   opacity:0;transition:opacity .45s ease}
 .library.open{opacity:1}
+.library .lib-title{color:var(--cream)}
+body:has(.library:not([hidden])) .gnav{display:none}
 .lib-inner{max-width:1120px;margin:0 auto}
 .lib-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:1rem}
 .lib-back{font-family:var(--sc);font-size:.9rem;letter-spacing:.1em;color:var(--cream);background:transparent;
@@ -664,7 +679,7 @@
       <line x1="0" y1="0" x2="0" y2="3.2" stroke="#23253A" stroke-width=".7"/>
     </pattern>
 </defs></svg>
-<header class="gnav" id="gnav"><a class="logo" href="#hero" aria-label="Inayat Arshad, home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 112 112"><line x1="18" y1="88" x2="6" y2="46" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="6" y1="46" x2="30" y2="10" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="30" y1="10" x2="91" y2="50" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="6" y1="46" x2="70" y2="94" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="18" y1="88" x2="64" y2="6" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="6" y1="46" x2="91" y2="50" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="30" y1="10" x2="64" y2="6" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><line x1="64" y1="6" x2="91" y2="50" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><line x1="91" y1="50" x2="70" y2="94" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><line x1="70" y1="94" x2="18" y2="88" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><circle cx="30" cy="10" r="4" fill="currentColor"/><circle cx="64" cy="6" r="4" fill="currentColor"/><circle cx="91" cy="50" r="4" fill="currentColor"/><circle cx="70" cy="94" r="4" fill="currentColor"/><circle cx="18" cy="88" r="4" fill="currentColor"/><circle cx="6" cy="46" r="4" fill="currentColor"/><rect x="30" y="34" width="44" height="34" fill="var(--logo-bg,#F4F2EE)"/><text x="52" y="62" text-anchor="middle" font-family="Manrope,Arial,Helvetica,sans-serif" font-weight="800" font-size="30" letter-spacing="-1" fill="currentColor">In.</text></svg></a><nav aria-label="Sections"><ul><li><a href="#hero" data-s="hero">Home</a></li><li><a href="#education" data-s="education">Education</a></li><li><a href="#experience" data-s="experience">Experience</a></li><li><a href="#research" data-s="research">Research</a></li><li><a href="#projects" data-s="projects">Projects</a></li><li><a href="#writing" data-s="writing">Writing</a></li><li><a href="#skills" data-s="skills">Skills</a></li><li><a href="#leadership" data-s="leadership">Leadership</a></li><li><a href="#reading" data-s="reading">Library</a></li></ul></nav><a class="gn-mail" href="mailto:enayyat156@gmail.com" aria-label="Email Inayat"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a><a class="gn-cta" href="#contact">Contact</a></header>
+<header class="gnav" id="gnav"><a class="logo" href="#hero" aria-label="Inayat Arshad, home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 112 112"><line x1="18" y1="88" x2="6" y2="46" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="6" y1="46" x2="30" y2="10" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="30" y1="10" x2="91" y2="50" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="6" y1="46" x2="70" y2="94" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="18" y1="88" x2="64" y2="6" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="6" y1="46" x2="91" y2="50" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="30" y1="10" x2="64" y2="6" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><line x1="64" y1="6" x2="91" y2="50" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><line x1="91" y1="50" x2="70" y2="94" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><line x1="70" y1="94" x2="18" y2="88" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><circle cx="30" cy="10" r="4" fill="currentColor"/><circle cx="64" cy="6" r="4" fill="currentColor"/><circle cx="91" cy="50" r="4" fill="currentColor"/><circle cx="70" cy="94" r="4" fill="currentColor"/><circle cx="18" cy="88" r="4" fill="currentColor"/><circle cx="6" cy="46" r="4" fill="currentColor"/><rect x="30" y="34" width="44" height="34" fill="var(--logo-bg,#F4F2EE)"/><text x="52" y="62" text-anchor="middle" font-family="Manrope,Arial,Helvetica,sans-serif" font-weight="800" font-size="30" letter-spacing="-1" fill="currentColor">In.</text></svg></a><nav aria-label="Sections"><ul><li><a href="#hero" data-s="hero">Home</a></li><li><a href="#education" data-s="education">Education</a></li><li><a href="#research" data-s="research">Research</a></li><li><a href="#experience" data-s="experience">Experience</a></li><li><a href="#projects" data-s="projects">Projects</a></li><li><a href="#writing" data-s="writing">Writing</a></li><li><a href="#skills" data-s="skills">Skills</a></li><li><a href="#leadership" data-s="leadership">Leadership</a></li><li><a href="#reading" data-s="reading">Library</a></li></ul></nav><a class="gn-mail" href="mailto:enayyat156@gmail.com" aria-label="Email Inayat"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a><a class="gn-cta" href="#contact">Contact</a></header>
 
 <section class="hero" id="hero">
   <canvas id="silk" class="layer"></canvas>
@@ -678,7 +693,7 @@
     <div></div>
 
     <div class="title">
-      <div class="eyebrow">AI/ML Engineer · Communications &amp; Data</div>
+      <div class="eyebrow">AI &amp; NLP Researcher · Software Engineer</div>
       <h1>
         <span class="l"><span>Inayat</span></span>
         <span class="l"><span>Arshad<em>.</em></span></span>
@@ -704,8 +719,8 @@
   <section class="s intro" id="about">
     <div class="wrap about">
       <p class="s-num rv"><b>Hello</b> — About</p>
-      <p class="lede rv">I build machine learning for places where <strong>the network is the constraint</strong>: satellite nodes with a thin downlink, sensors streaming over ESP32 and Bluetooth, drones that need an answer inside 50&nbsp;ms.</p>
-      <p class="bio-p rv">At <strong>Space Systems Ltd (UK)</strong> I work on onboard AI and <strong>federated learning on Jetson edge boards</strong> for a <strong>European Space Agency (ESA) GSTP</strong> project. At <strong>TechGIS</strong> I lead the applied AI department, building connected IoT and telemetry systems. Alongside both, I write for <strong>Paradigm Shift</strong> about how AI is reshaping public infrastructure.</p>
+      <p class="lede rv">I build language technology for the people <strong>most systems leave out</strong>: Urdu datasets labelled by hand, tests that show where multilingual models fall short, and AI that shows its evidence.</p>
+      <p class="bio-p rv">I am a computer science graduate of <strong>PIEAS</strong>, working on <strong>multilingual NLP, speech robustness and reliable access to information</strong>. At <strong>TechGIS</strong> I lead a 30-engineer applied AI department and built VYBERO, a real-time voice agent. I also write for <strong>Paradigm Shift</strong> and <strong>Scientia Magazine</strong>, because people deserve to understand the technology shaping their lives.</p>
       <div class="cta rv">
             <a class="btn dark" href="#education">Explore my work <span class="ic">↓</span></a>
             <a class="btn light" href="#contact">Get in touch</a>
@@ -728,7 +743,7 @@
   <!-- ——— numbers ——— -->
   <section class="s band numbers" id="numbers"><div class="wrap">
     <p class="s-num rv"><b>At a glance</b> — In numbers</p>
-    <div class="stats big"><div class="stat rv"><span class="v">3.72<small>/4.00</small></span><span class="k"><b>PIEAS</b>Top 2% of the cohort, with a Certificate of Merit</span></div><div class="stat rv"><span class="v">7<small>th</small></span><span class="k"><b>Nationwide</b>Ranked in the Intermediate exams, 94.5%</span></div><div class="stat rv"><span class="v">76<small>%</small></span><span class="k"><b>Federated learning</b>Accuracy kept with 20% faulty satellite nodes, vs 18% under FedAvg</span></div><div class="stat rv"><span class="v">5.3<small>:1</small></span><span class="k"><b>Onboard compression</b>Bit-exact JPEG2000 before SDR downlink</span></div><div class="stat rv"><span class="v">12<small> ms</small></span><span class="k"><b>TRUST-X</b>Real-time explanation latency, inside a 50 ms budget</span></div><div class="stat rv"><span class="v">4</span><span class="k"><b>Papers</b>1 published at IEEE, 3 submitted or under review</span></div></div>
+    <div class="stats big"><div class="stat rv"><span class="v">3.72<small>/4.00</small></span><span class="k"><b>PIEAS</b>Top 2% of the cohort, with the Rector’s Certificate of Merit</span></div><div class="stat rv"><span class="v">14,337</span><span class="k"><b>URTOX</b>Urdu samples annotated by hand, the first token-level toxic-span corpus for the language</span></div><div class="stat rv"><span class="v">4</span><span class="k"><b>Papers</b>1 published at an IEEE conference, 1 accepted, 2 under journal review</span></div><div class="stat rv"><span class="v">500<small> ms</small></span><span class="k"><b>VYBERO</b>Voice-agent latency stays under this, across 1,000+ calls a month</span></div><div class="stat rv"><span class="v">120</span><span class="k"><b>Teaching</b>Undergraduates taught in Introduction to AI; voted best teacher by the cohort</span></div><div class="stat rv"><span class="v">7<small>th</small></span><span class="k"><b>Nationwide</b>Ranked in the FSc Pre-Engineering examinations, 2022</span></div></div>
   </div></section>
 
   <!-- ——— 01 education ——— -->
@@ -748,29 +763,30 @@
       </svg>
       <figcaption>Pl. III · A book left open</figcaption>
     </figure>
-      <div class="s-head rv"><p class="s-num"><b>01</b> — Education</p><h2>Foundations in <em>networks &amp; signals</em></h2></div>
+      <div class="s-head rv"><p class="s-num"><b>01</b> — Education</p><h2>Foundations in <em>computer science</em></h2></div>
       <div class="edu">
         <article class="edu-main rv">
           <p class="when">Sep 2022 — Jul 2026<span>Islamabad, Pakistan</span></p>
           <div>
             <h3>BS Computer &amp; Information Sciences</h3>
             <p class="org"><a href="https://www.pieas.edu.pk" target="_blank" rel="noopener">Pakistan Institute of Engineering and Applied Sciences (PIEAS)</a></p>
-            <p class="grade"><b>3.72 / 4.00</b> · top 2% · Certificate of Merit</p>
+            <p class="grade"><b>3.72 / 4.00</b> · top 2% · <a href="https://drive.google.com/file/d/1rUjS9gklbZImPb7x-Bc6C9NrNoLI1B0U/view?usp=sharing" target="_blank" rel="noopener">Certificate of Merit ↗</a></p>
+            <p class="thesis"><span>Thesis</span>Multimodal and Explainable Toxic Span Detection for Low-Resource Urdu: From Text to Speech</p>
           </div>
           <ul class="course">
-            <li><span>Data Communication &amp; Computer Networks</span><b>A · Lab A</b></li>
-            <li><span>Signal &amp; Image Processing</span><b>A</b></li>
-            <li><span>Computer Security</span><b>A</b></li>
+            <li><span>Discrete Mathematics</span><b>A</b></li>
             <li><span>Probability &amp; Statistics</span><b>A</b></li>
+            <li><span>Computer Security</span><b>A</b></li>
+            <li><span>Data Communication &amp; Computer Networks</span><b>A · Lab A</b></li>
+            <li><span>Operating Systems</span><b>A− · Lab A+</b></li>
+            <li><span>Database Systems</span><b>A− · Lab A</b></li>
+            <li><span>Analysis of Algorithms</span><b>A−</b></li>
+            <li><span>Fundamentals of Machine Learning</span><b>A−</b></li>
+            <li><span>Information Storage &amp; Retrieval</span><b>A−</b></li>
+            <li><span>Parallel &amp; Distributed Processing</span><b>A−</b></li>
+            <li><span>Signal &amp; Image Processing</span><b>A</b></li>
             <li><span>Numerical Methods</span><b>A</b></li>
             <li><span>Differential Equations</span><b>A+</b></li>
-            <li><span>Discrete Mathematics</span><b>A</b></li>
-            <li><span>Operating Systems</span><b>A− · Lab A+</b></li>
-            <li><span>Parallel &amp; Distributed Processing</span><b>A−</b></li>
-            <li><span>Fundamentals of Machine Learning</span><b>A−</b></li>
-            <li><span>Database Systems</span><b>A− · Lab A</b></li>
-            <li><span>Information Storage &amp; Retrieval</span><b>A−</b></li>
-            <li><span>Analysis of Algorithms</span><b>A−</b></li>
           </ul>
         </article>
         <article class="edu-side rv">
@@ -783,7 +799,37 @@
     </div>
   </section>
 
-  <!-- ——— 02 experience ——— -->
+  <!-- ——— 02 research ——— -->
+  <section class="s" id="research">
+    <div class="wrap">
+      <div class="s-head rv"><p class="s-num"><b>02</b> — Research</p><h2>Publications <em>&amp; ongoing work</em></h2></div>
+      <ol class="pubs">
+        <li class="rv"><span class="tag">C1</span>
+          <div><h3>TRUST-X: Real-Time Explainable Decision-Making Framework for Reinforcement Learning-Based UAV Control</h3>
+            <p>H. Akbar, <b>I. Arshad</b>, et al. · IEEE International Conference on Emerging Technologies, 2025 · I designed the explainability layer: a surrogate decision tree fitted on 10,000 state–action pairs, and a Monte Carlo approximation of SHAP that cut computation time by 70%, giving explanations in 12 ms.</p>
+            <div class="acts"><a class="ib" href="https://doi.org/10.1109/ICET66147.2025.11321422" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/></svg>IEEE Xplore</a><a class="ib" href="https://github.com/inayatarshad/DRL-trust_x-drones" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div></div>
+          <span class="pst on">Published</span></li>
+        <li class="rv"><span class="tag">C2</span>
+          <div><h3>LinguaParity: Do Multilingual LLMs Provide Equal Access to Information Across Languages?</h3>
+            <p><b>I. Arshad</b> · International Conference on AI Across Disciplines (ICAAD), Konya, Türkiye, 2026 · 32 parallel information needs in eight languages, tested against live Wikipedia. Native-language evidence covered 95% of key facts in English, 61% in Spanish and Dutch, and only 5% in Yoruba and Amharic, at up to 4.0× the token cost.</p>
+            <div class="acts"><a class="ib" href="https://www.researchgate.net/publication/415532766_LinguaParity_Do_Multilingual_LLMs_Provide_Equal_Access_to_Information_Across_Languages" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="4"/><text x="12" y="16" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="9" font-weight="700" fill="currentColor" stroke="none">RG</text></svg>ResearchGate</a><a class="ib" href="https://github.com/inayatarshad/linguaparity" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div></div>
+          <span class="pst on">Accepted</span></li>
+        <li class="rv"><span class="tag">J1</span>
+          <div><h3>MUTEX: Multilingual Transformers and CRF for Urdu Toxic Span Detection</h3>
+            <p><b>I. Arshad</b>, et al. · Language Resources and Evaluation (Springer) · created URTOX, the first token-level toxic-span corpus for Urdu: 14,337 hand-annotated samples with guidelines for context, code-switching and morphology (Cohen’s κ = 0.82, Krippendorff’s α = 0.81), and an XLM-RoBERTa + CRF model that locates the toxic spans.</p>
+            <div class="acts"><a class="ib" href="https://arxiv.org/abs/2603.05057" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/></svg>arXiv</a><a class="ib" href="https://toxic-span-detection-urdu.vercel.app" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>URTOX</a><a class="ib" href="https://github.com/inayatarshad/toxic_span_detection_urdu" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div></div>
+          <span class="pst">Under review</span></li>
+        <li class="rv"><span class="tag">J2</span>
+          <div><h3>Advancing Urdu Toxicity Detection: Span Models and a Multimodal Audio Extension</h3>
+            <p>F. Saleem, <b>I. Arshad</b>, et al. · Computer Speech &amp; Language (Elsevier) · takes URTOX into speech: all 14,337 samples paired with generated audio, plus 2,000 clips of real recorded speech. MUTEX-M fuses MMS-300M speech and XLM-RoBERTa text features and reached 77.1% F1 on real speech.</p>
+            <div class="acts"><a class="ib" href="https://www.researchgate.net/publication/414885823_Advancing_Urdu_Toxicity_Detection_Improved_Span_Models_and_a_Multimodal_Audio_Extension" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="4"/><text x="12" y="16" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="9" font-weight="700" fill="currentColor" stroke="none">RG</text></svg>ResearchGate</a><a class="ib" href="https://github.com/inayatarshad/toxic_span_detection_urdu" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div></div>
+          <span class="pst">Under review</span></li>
+      </ol>
+      <p class="aside rv">Full list on <a href="https://scholar.google.com/citations?user=CqyCfTUAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> and <a href="https://www.researchgate.net/profile/Inayat-Arshad" target="_blank" rel="noopener">ResearchGate</a>.</p>
+    </div>
+  </section>
+
+  <!-- ——— 03 experience ——— -->
   <section class="s" id="experience">
     <div class="wrap">
       <figure class="deco" aria-label="Sketch: an hourglass on a wooden frame">
@@ -805,93 +851,49 @@
       </svg>
       <figcaption>Pl. V · Time, kept in sand</figcaption>
     </figure>
-      <div class="s-head rv"><p class="s-num"><b>02</b> — Experience</p><h2>Systems that run on <em>the edge</em> of the link</h2></div>
+      <div class="s-head rv"><p class="s-num"><b>03</b> — Experience</p><h2>Research, teaching <em>&amp; production systems</em></h2></div>
       <ol class="xp">
-        <li class="rv">
-          <p class="when">Oct 2026 — now<span>Remote · Manchester, UK</span></p>
-          <div><h3>AI/ML Engineer, Earth Observation &amp; Geoinformatics</h3><p class="org"><a href="https://spacesystems.uk" target="_blank" rel="noopener">Space Systems Ltd ↗</a></p></div>
-          <ul>
-            <li>Built a federated learning client on NVIDIA Jetson Nano and then AGX Orin boards acting as satellite nodes for an <strong>ESA GSTP</strong> project, with a ground station merging their updates. Byzantine-resilient aggregation kept 76% of clean-baseline accuracy with 20% faulty nodes, versus 18% under standard FedAvg.</li>
-            <li>Built onboard processing for a bandwidth-limited downlink: dark-reference correction, denoising and lossless JPEG2000 compression (5.3:1, bit-exact) before SDR transmission. Deployed Sentinel-1/2 segmentation models to the edge via ONNX.</li>
-          </ul>
-        </li>
         <li class="rv">
           <p class="when">Oct 2025 — now<span>Islamabad</span></p>
           <div><h3>Head of Applied AI</h3><p class="org"><a href="https://www.tech-gis.com/about" target="_blank" rel="noopener">TechGIS ↗</a></p></div>
           <ul>
-            <li>Lead a 30-person department building connected urban systems: the Askari River View City digital twin fed by ESP32 sensor telemetry, real-time tracking and geofencing for a 38-cart fleet at Capital Smart City, and <a href="https://www.tech-gis.com/products/vybero" target="_blank" rel="noopener">VYBERO</a>, a multilingual voice agent (56 languages).</li>
-            <li>When the main sponsor withdrew, took part in negotiations that secured PKR 800,000 in replacement funding.</li>
+            <li>Lead an applied AI department of 30 engineers; promoted from AI Engineer in April 2026. Built <a href="https://dermiere-asthetics.vercel.app/vybero" target="_blank" rel="noopener">VYBERO</a>, a real-time voice agent for customer conversations (under 500 ms latency, 1,000+ calls a month): its speech-recognition, reasoning and response pipeline, and the FastAPI services behind it.</li>
+            <li>Set up a shared model-evaluation workflow and model versioning across products, and review monthly LLM-API and cloud costs by service to find expensive calls and remove duplicated infrastructure.</li>
           </ul>
         </li>
         <li class="rv">
           <p class="when">Sep 2025 — Aug 2026<span>Islamabad</span></p>
-          <div><h3>AI &amp; ML Research Assistant</h3><p class="org"><a href="https://www.pieas.edu.pk" target="_blank" rel="noopener">PIEAS AI Center, CMS Lab ↗</a></p></div>
+          <div><h3>AI Research Assistant</h3><p class="org"><a href="https://www.pieas.edu.pk" target="_blank" rel="noopener">PIEAS AI Center, CMS Lab ↗</a></p></div>
           <ul>
-            <li>Researched trustworthy AI for systems that run on sensor data under real-time limits: whether explanations faithfully reflect what models rely on, applied to drone control and multi-band satellite imagery, with reproducible annotation, training and evaluation pipelines.</li>
-            <li>Applied in <a href="https://ieeexplore.ieee.org/document/11321422" target="_blank" rel="noopener">TRUST-X</a> (IEEE) and in burn-scar segmentation work submitted to IEEE IGARSS 2026 with Dr Abdul Majid and Dr Asifullah Khan.</li>
+            <li>Built and hand-annotated the <a href="https://toxic-span-detection-urdu.vercel.app" target="_blank" rel="noopener">URTOX</a> corpus (sentence labels, token-level spans and subcategories), designed its annotation guidelines and agreement checks, and co-authored the two journal papers that came from it.</li>
+            <li>Co-authored a burn-scar segmentation paper submitted to IEEE IGARSS 2026. Worked with <a href="https://faculty.pieas.edu.pk/asifullah/" target="_blank" rel="noopener">Prof. Dr. Asifullah Khan</a>, <a href="https://scholar.google.com/citations?user=UbKFjswAAAAJ" target="_blank" rel="noopener">Dr. Aneela Zameer</a> and <a href="https://faculty.pieas.edu.pk/ijazhussain/" target="_blank" rel="noopener">Dr. Ijaz Hussain</a>.</li>
+          </ul>
+        </li>
+        <li class="rv">
+          <p class="when">Jan — May 2026<span>Islamabad</span></p>
+          <div><h3>Teaching Assistant, Introduction to AI</h3><p class="org"><a href="https://www.pieas.edu.pk" target="_blank" rel="noopener">PIEAS ↗</a></p></div>
+          <ul>
+            <li>Led tutorials and labs for 120 undergraduates across two batches, supporting Python implementations of search, ML and NLP algorithms, and grading, under <a href="https://faculty.pieas.edu.pk/abdulmajid/index.htm" target="_blank" rel="noopener">Prof. Dr. Abdul Majid</a>.</li>
+            <li>Taught through visual examples and everyday analogies; <strong>voted best teacher</strong> by the cohort at their farewell.</li>
           </ul>
         </li>
         <li class="rv">
           <p class="when">Jul — Aug 2025<span>Rawalpindi</span></p>
-          <div><h3>AI/ML Engineering Intern, ISR Department</h3><p class="org"><a href="https://nastp.gov.pk" target="_blank" rel="noopener">Siber Koza, NASTP ↗</a></p></div>
+          <div><h3>AI/ML Engineering Intern</h3><p class="org"><a href="https://siberkoza.com" target="_blank" rel="noopener">Siber Koza</a>, <a href="https://nastp.gov.pk" target="_blank" rel="noopener">NASTP ↗</a></p></div>
           <ul>
-            <li>LSTM and Transformer anomaly detection on aviation telemetry, flagging abnormal flight behaviour, sensor spoofing and integrity faults with 92% accuracy.</li>
-            <li>Analysed trajectories against SRTM elevation in QGIS/PostGIS and Grafana to detect route deviations and potential GPS spoofing, supervised by Amina Javaid and Dr Mehmet Yavuz Yağcı.</li>
-          </ul>
-        </li>
-        <li class="rv">
-          <p class="when">Mar — Jun 2026<span>Islamabad</span></p>
-          <div><h3>Teaching Assistant &amp; Lab Engineer</h3><p class="org"><a href="https://www.pieas.edu.pk" target="_blank" rel="noopener">PIEAS ↗</a></p></div>
-          <ul>
-            <li>Ran the Data Communication &amp; Computer Networks lab: network configuration, protocol analysis with Wireshark, subnetting and routing exercises, and assessment preparation.</li>
-            <li>Technical support for the <a href="https://www.linkedin.com/in/inayat-arshad/overlay/Certifications/1906619318/treasury/?profileId=ACoAAEOrNgsBqaklxoD1EI1hEB5bAq5dn-SAQzs" target="_blank" rel="noopener">Training on Network Penetration Testing and Ethical Hacking</a> (18–22 Aug 2025), with the Cyber Security Division, Strategic Plans Division.</li>
-          </ul>
-        </li>
-        <li class="rv">
-          <p class="when">Jun — Sep 2024<span>Islamabad</span></p>
-          <div><h3>Cyber Security Engineer Intern</h3><p class="org"><a href="https://www.bytewiseltd.com" target="_blank" rel="noopener">Bytewise Limited ↗</a></p></div>
-          <ul>
-            <li>Network reconnaissance and vulnerability assessment with Nmap, Burp Suite and OWASP ZAP; a Python tool for port enumeration and log triage saved 2 hours per lab across 12 weekly sprints.</li>
+            <li>Named <a href="https://www.linkedin.com/in/inayat-arshad/overlay/Position/2733610191/treasury/?profileId=ACoAAEOrNgsBqaklxoD1EI1hEB5bAq5dn-SAQzs" target="_blank" rel="noopener">Intern of the Year</a>. Built LSTM and Transformer models for predictive maintenance, with 92% anomaly-detection accuracy across three aircraft engine parameters, and kept three production ML pipelines stable through automated retraining.</li>
+            <li>Researched FFT-based hybrid Transformers for summarisation in PyTorch: replacing attention with 1D and 2D Fourier blocks gave a 40% speedup. Analysed the learned representations with CKA and SVD.</li>
+            <li>Managed the Siber Koza Womenpreneurship Program, arranging networking activities to support women entrepreneurs.</li>
           </ul>
         </li>
         <li class="rv">
           <p class="when">Jun — Sep 2023<span>Remote · Germany</span></p>
           <div><h3>AI Data Engineer Intern</h3><p class="org"><a href="https://www.naeco.blue" target="_blank" rel="noopener">NAECO Blue GmbH ↗</a></p></div>
           <ul>
-            <li>Prophet forecasting pipelines combining gridded Copernicus ERA5 weather data with field sensor streams for energy and NO₂/PM2.5 air quality; LangChain agent workflows cut manual processing time by about 60%.</li>
+            <li>Built forecasting pipelines combining Copernicus ERA5 climate data with energy production and consumption series, and automated data extraction with LangChain agents, cutting manual effort by about 60%.</li>
           </ul>
         </li>
       </ol>
-    </div>
-  </section>
-
-  <!-- ——— 03 research ——— -->
-  <section class="s" id="research">
-    <div class="wrap">
-      <div class="s-head rv"><p class="s-num"><b>03</b> — Research</p><h2>Publications <em>&amp; ongoing work</em></h2></div>
-      <ol class="pubs">
-        <li class="rv"><span class="tag">C1</span>
-          <div><h3>TRUST-X: Real-Time Explainable Decision-Making Framework for Reinforcement Learning-Based UAV Control</h3>
-            <p>H. Akbar, I. Arshad, et al. · IEEE · explains a drone controller’s decisions to its operator in real time, inside a 50 ms control-loop budget: surrogate tree, SHAP-lite, counterfactuals and a Bayesian trust loop.</p>
-            <div class="acts"><a class="ib" href="https://ieeexplore.ieee.org/document/11321422" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/></svg>IEEE Xplore</a><a class="ib" href="https://github.com/inayatarshad/DRL-trust_x-drones" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div></div>
-          <span class="pst on">Published</span></li>
-        <li class="rv"><span class="tag">C2</span>
-          <div><h3>Disentangling Spectral and Spatial Evidence in Deep Burn-Scar Segmentation: A Factorial Ablation with Faithfulness-Checked Attributions</h3>
-            <p>A. Majid, A. Khan, I. Arshad · IEEE IGARSS 2026 · a 2×2 factorial ablation, all 24 Sentinel-2 bands vs one spectral index, with and without spatial context. Spatial context was the only consistently helpful learned step (best U-Net 0.52 mean IoU); attributions checked with occlusion and weight randomisation.</p>
-            <div class="acts"><a class="ib" href="https://drive.google.com/file/d/1KRhztnoRcmpf1nZA6q4Z7CAqYCpTh288/view" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/></svg>Read</a></div></div>
-          <span class="pst">Submitted</span></li>
-        <li class="rv"><span class="tag">J1</span>
-          <div><h3>MUTEX: Leveraging Multilingual Transformers and Conditional Random Fields for Enhanced Urdu Toxic Span Detection</h3>
-            <p>I. Arshad, et al. · Language Resources and Evaluation · created URTOX, a 14,337-sample manually annotated Urdu dataset (Cohen’s κ = 0.82), and an explainable XLM-RoBERTa–CRF model reaching 60.0% token-level F1 that isolates the exact toxic spans.</p>
-            <div class="acts"><a class="ib" href="https://arxiv.org/abs/2603.05057" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/></svg>MUTEX · arXiv</a><a class="ib" href="https://arxiv.org/abs/2603.05057" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>URTOX dataset</a></div></div>
-          <span class="pst">Under review</span></li>
-        <li class="rv"><span class="tag">J2</span>
-          <div><h3>Advancing Urdu Toxicity Detection: Span Models and a Multimodal Audio Extension</h3>
-            <p>F. Saleem, I. Arshad, et al. · Computer Speech &amp; Language · extends URTOX to speech with MUTEX-M: 14,337 text samples paired with generated audio, plus URTOX-HumanAudio, 2,000 clips of real recorded speech.</p>
-            <div class="acts"><a class="ib" href="https://www.researchgate.net/publication/414885823_Advancing_Urdu_Toxicity_Detection_Improved_Span_Models_and_a_Multimodal_Audio_Extension" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="4"/><text x="12" y="16" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="9" font-weight="700" fill="currentColor" stroke="none">RG</text></svg>MUTEX-M · ResearchGate</a></div></div>
-          <span class="pst">Under review</span></li>
-      </ol>
-      <p class="aside rv">Full list on <a href="https://scholar.google.com/citations?user=CqyCfTUAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> and <a href="https://www.researchgate.net/profile/Inayat-Arshad" target="_blank" rel="noopener">ResearchGate</a>.</p>
     </div>
   </section>
 
@@ -917,71 +919,70 @@
       </svg>
       <figcaption>Pl. VI · A model of the heavens</figcaption>
     </figure>
-      <div class="s-head rv"><p class="s-num"><b>04</b> — Selected projects</p><h2>Signals, nodes <em>&amp; the reasons behind them</em></h2></div>
+      <div class="s-head rv"><p class="s-num"><b>04</b> — Selected projects</p><h2>Systems that <em>check their own answers</em></h2></div>
 
       <article class="proj rv">
-        <figure class="art" data-art="fl"></figure>
+        <figure class="art" data-art="rag"></figure>
         <div class="pt">
-          <p class="pi">P / 01 · Space Systems Ltd · <b>ESA GSTP</b></p>
-          <h3>Federated learning across a simulated satellite constellation</h3>
-          <p class="stack">Jetson Nano · AGX Orin · ONNX · Byzantine-resilient aggregation · SDR</p>
-          <p>Edge boards act as satellite nodes and train locally; a ground station merges their updates. Robust aggregation keeps the model useful when a fifth of the constellation sends faulty updates, and onboard compression fits imagery into a bandwidth-limited downlink.</p>
-          <div class="metrics"><div><b>76%</b><span>accuracy kept, 20% faulty nodes</span></div><div><b>18%</b><span>under standard FedAvg</span></div><div><b>5.3:1</b><span>lossless, bit-exact</span></div></div>
-          <div class="acts"><a class="ib" href="https://spacesystems.uk" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg>Space Systems Ltd</a></div>
+          <p class="pi">P / 01 · Python · LangGraph · Chroma · Groq · Streamlit</p>
+          <h3>Agentic RAG: retrieval that corrects itself</h3>
+          <p class="stack">Hybrid search · claim verification · abstention</p>
+          <p>Nine LangGraph agents answer questions from documents and check their own work. They retrieve evidence with hybrid dense and BM25 search, rewrite queries that fail or search the web, and fact-check every claim before replying.</p>
+          <p>It is designed to abstain rather than guess. An evaluation harness of 31 questions, nine of them unanswerable traps, measures unsupported claims against a standard single-pass RAG baseline.</p>
+          <div class="metrics"><div><b>9</b><span>agents, bounded loops</span></div><div><b>180</b><span>offline tests</span></div><div><b>31</b><span>evaluation questions</span></div></div>
+          <div class="acts"><a class="ib" href="https://github.com/inayatarshad/multi-agentic-rag" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
         </div>
       </article>
 
       <article class="proj flip rv">
-        <figure class="art" data-art="mesh"></figure>
+        <figure class="art" data-art="gaps"></figure>
         <div class="pt">
-          <p class="pi">P / 02 · Kotlin · Android · Python/Flask</p>
-          <h3>ResQ Mesh: offline emergency messaging over Bluetooth</h3>
-          <p class="stack">BLE · store-and-forward · TTL · Ed25519</p>
-          <p>SOS messages hop phone-to-phone over Bluetooth Low Energy until one phone with internet uploads them to a responder dashboard. Store-and-forward routing, duplicate suppression, TTL limits, gateway-first next-hop selection, and Ed25519-signed packets that relays can route but not alter.</p>
-          <p>A compact 20–30 byte explanation frame, one BLE read, carries the triage decision and its reasons back to the sender, rendered locally in English, Urdu or Punjabi.</p>
-          <div class="metrics"><div><b>20–30 B</b><span>explanation frame</span></div><div><b>125</b><span>tests</span></div><div><b>4-hop</b><span>mesh simulator</span></div></div>
-          <div class="acts"><a class="ib" href="https://github.com/inayatarshad/android_dev_bluetooth" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
+          <p class="pi">P / 02 · TypeScript · Next.js · Node.js</p>
+          <h3>Lacuna: finding what NLP has not studied</h3>
+          <p class="stack">Research gap and discovery engine</p>
+          <p>Filters 130,930 ACL Anthology and OpenAlex records into 16,612 papers, with traceable metadata tags and BM25 search. A five-component score over the language × task matrix ranks the most under-researched pairings.</p>
+          <p>Its findings guided our language choices for a top-25 finish among 250+ teams in the NeuroLogic ’26 Global NLP Datathon.</p>
+          <div class="metrics"><div><b>16,612</b><span>papers mapped</span></div><div><b>79 × 26</b><span>languages × tasks</span></div><div><b>~250 ms</b><span>warm query latency</span></div></div>
+          <div class="acts"><a class="ib" href="https://research-gap-engine.vercel.app" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg>Live</a><a class="ib" href="https://github.com/inayatarshad/research-gap_engine" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
         </div>
       </article>
 
       <article class="proj rv">
-        <figure class="art" data-art="tree"></figure>
+        <figure class="art" data-art="morph"></figure>
         <div class="pt">
-          <p class="pi">P / 03 · PyTorch · TD3 · DDPG · PPO</p>
-          <h3>TRUST-X: real-time explanations for RL drone control</h3>
-          <p class="stack">Surrogate tree · SHAP-lite · counterfactuals · Kalman trust filter</p>
-          <p>An open, runnable re-implementation of the TRUST-X framework. Every decision of the UAV policy gets an IF-THEN rule, its top three factors and a minimal counterfactual, inside a 50 ms budget, while a Bayesian trust filter decides how much detail the operator sees.</p>
-          <pre class="term"><span>Action</span> ADVANCE (confidence 70%)
-<span>Key factors</span> vel_y (+0.25), range_front (−0.19), battery (+0.16)
-<span>Contrast</span> If range_front were 9.3 m higher and goal_dz 22.4 m higher,
-         the UAV would veer left instead of advance.</pre>
-          <div class="metrics"><div><b>12 ms</b><span>mean latency · p95 43.5 ms</span></div><div><b>6.4%</b><span>missions with intervention (vs 87.3%)</span></div><div><b>+27 pp</b><span>operator trust (vs −41 pp)</span></div></div>
-          <p class="note">Measured with simulated operators, 20 × 50 paired missions.</p>
-          <div class="acts"><a class="ib" href="https://github.com/inayatarshad/DRL-trust_x-drones" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a><a class="ib" href="https://ieeexplore.ieee.org/document/11321422" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/></svg>Paper</a></div>
+          <p class="pi">P / 03 · PyTorch · UniMorph · Next.js</p>
+          <h3>MorphoLens: does morphology help on unseen words?</h3>
+          <p class="stack">Lemma-disjoint evaluation in five languages</p>
+          <p>A reproducible benchmark on UniMorph data for Urdu, Turkish, Romanian, Evenki and Chukchi. Under a random split, 97% of test lemmas had already appeared in training; on lemma-disjoint splits the same model fell from 43.6% to 27.4% accuracy in Turkish.</p>
+          <p>Representation matters too: one token per morphological feature beat a single tag token by 25.6 points in Turkish and 22.8 in Urdu on unseen lemmas (p &lt; 0.001). This work led to LinguaParity.</p>
+          <div class="metrics"><div><b>674,866</b><span>UniMorph triples</span></div><div><b>+25.6</b><span>points, Turkish</span></div><div><b>+22.8</b><span>points, Urdu</span></div></div>
+          <div class="acts"><a class="ib" href="https://morpholens-app.vercel.app" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg>Live</a><a class="ib" href="https://github.com/inayatarshad/morpholens_app" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
         </div>
       </article>
 
       <article class="proj flip rv">
-        <figure class="art" data-art="overlap"></figure>
+        <figure class="art" data-art="clinic"></figure>
         <div class="pt">
-          <p class="pi">P / 04 · LightGBM · Random Forest · TreeSHAP</p>
-          <h3>BenignMAL-XAI: explainable static PE malware detection</h3>
-          <p class="stack">Attribution stability auditing</p>
-          <p>An explainable static malware detector trained on 4,200 Windows PE files, with TreeSHAP explanations. Then the audit: seven harmless file edits. Zero-padding alone cut top-5 attribution overlap to 0.62 and shifted the explanation in 18% of samples, without changing the verdict.</p>
-          <div class="metrics"><div><b>0.94</b><span>ROC-AUC</span></div><div><b>91%</b><span>detection at 3% FPR</span></div><div><b>0.62</b><span>top-5 overlap after padding</span></div></div>
-          <div class="acts"><a class="ib" href="https://github.com/inayatarshad/BenignMAL-XAI" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
+          <p class="pi">P / 04 · Next.js · PostgreSQL · FastAPI · MediaPipe</p>
+          <h3>Dermiére Clinic OS: a multi-tenant clinic platform</h3>
+          <p class="stack">Data modelling · role-based access · on-device vision</p>
+          <p>An 11-table PostgreSQL data model for a clinic with several locations: role-based access, appointment and billing workflows, per-location invoice numbering and analytics. VYBERO voice bookings and call logs sync into the same patient and appointment records.</p>
+          <p>Face analysis for before/after previews runs on the device with self-hosted MediaPipe WASM, so face images and landmarks stay in the browser.</p>
+          <div class="metrics"><div><b>11</b><span>PostgreSQL tables</span></div><div><b>Voice</b><span>bookings via VYBERO</span></div><div><b>WASM</b><span>on-device face analysis</span></div></div>
+          <div class="acts"><a class="ib" href="https://dermiere-asthetics.vercel.app/vybero" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg>Live</a><a class="ib" href="https://github.com/inayatarshad/dermiere_asthetics" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
         </div>
       </article>
 
       <article class="proj rv">
-        <figure class="art" data-art="agents"></figure>
+        <figure class="art" data-art="fusion"></figure>
         <div class="pt">
-          <p class="pi">P / 05 · Python · LangGraph · LLMs</p>
-          <h3>Vanguard: AI-driven penetration testing framework</h3>
-          <p class="stack">Supervised by Dr Asifullah Khan &amp; Dr Abid Mughal</p>
-          <p>Coordinates four LLM agents and 28 tools to assess networked systems: host and service reconnaissance, port scanning, TLS configuration checks, vulnerability scanning and exposed-secret detection. Seven LLM backends including local Ollama for offline, privacy-preserving testing; up to five tools in parallel; severity-rated PDF reports.</p>
-          <div class="metrics"><div><b>4 · 28</b><span>agents · tools</span></div><div><b>7</b><span>LLM backends</span></div><div><b>127</b><span>tests in CI, Py 3.10–3.13</span></div></div>
-          <div class="acts"><a class="ib" href="https://github.com/inayatarshad/vanguard-sec" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
+          <p class="pi">P / 05 · PyTorch · CMU-MOSEI</p>
+          <h3>When fusion breaks: multimodal emotion robustness</h3>
+          <p class="stack">Early fusion · TFN · LMF · MulT</p>
+          <p>A reproducible pipeline that corrupts speech, text and visual inputs with 14 operators, including simulated speech-recognition errors, and measures how four fusion models hold up.</p>
+          <p>Removing speech and vision together kept at least 96% of the models’ skill above chance. Removing text cut it to 35–40%, so these “multimodal” models rely almost entirely on text.</p>
+          <div class="metrics"><div><b>14</b><span>corruption operators</span></div><div><b>96%</b><span>skill without audio + vision</span></div><div><b>35–40%</b><span>skill without text</span></div></div>
+          <div class="acts"><a class="ib" href="https://github.com/inayatarshad/Multimodal-Emotion-Recognition" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
         </div>
       </article>
     </div>
@@ -1010,14 +1011,15 @@
       <figcaption>Pl. II · Pen and ink</figcaption>
     </figure>
       <div class="s-head rv"><p class="s-num"><b>05</b> — Writing</p><div><h2>Writing for <em>the press</em></h2>
-        <p class="s-sub">Pieces for general readers on what AI and technology are doing to language, archives, security and the ground beneath us.</p></div></div>
+        <p class="s-sub">Pieces for general readers in Paradigm Shift and Scientia Magazine, on what AI is doing to language, speech, archives and security.</p></div></div>
       <div class="press">
-        <a class="pc rv" href="https://www.paradigmshift.com.pk/gps-spoofing/" target="_blank" rel="noopener"><span class="im"><img src="https://www.paradigmshift.com.pk/wp-content/uploads/2026/12/gps-spoofing-768x432.webp" alt="" loading="lazy"></span><span class="tx"><h3>GPS Spoofing and South Asia’s Unspoken Airspace Risk</h3><span class="by">Paradigm Shift · December 9, 2026</span></span></a>
-        <a class="pc rv" href="https://www.paradigmshift.com.pk/sinking-ground-pakistan/" target="_blank" rel="noopener"><span class="im"><img src="https://www.paradigmshift.com.pk/wp-content/uploads/2026/11/sinking-ground-pakistan-768x432.webp" alt="" loading="lazy"></span><span class="tx"><h3>Mapping the Sinking Ground: How Remote Sensing Can Protect Infrastructure in Pakistan</h3><span class="by">Paradigm Shift · November 8, 2026</span></span></a>
         <a class="pc rv" href="https://www.paradigmshift.com.pk/ai-dictionary/" target="_blank" rel="noopener"><span class="im"><img src="https://www.paradigmshift.com.pk/wp-content/uploads/2026/12/ai-dictionary-768x432.webp" alt="" loading="lazy"></span><span class="tx"><h3>Who Writes the Dictionary for AI? Pakistan’s Languages and the Missing Data</h3><span class="by">Paradigm Shift · December 14, 2026</span></span></a>
-        <a class="pc rv" href="https://www.paradigmshift.com.pk/binance-heist-2026/" target="_blank" rel="noopener"><span class="im"><img src="https://www.paradigmshift.com.pk/wp-content/uploads/2026/12/binance-heist-2026-768x432.webp" alt="" loading="lazy"></span><span class="tx"><h3>Stealing a Nation’s Budget: What the $6.3B Binance Heist Tells Us About State-Run Cybercrime</h3><span class="by">Paradigm Shift · December 8, 2026</span></span></a>
+        <a class="pc rv" href="https://scientiamag.org/why-synthetic-urdu-speech-needs-a-reality-check/" target="_blank" rel="noopener"><span class="im"><img src="https://scientiamag.org/wp-content/uploads/2026/10/123.jpg" alt="" loading="lazy"></span><span class="tx"><h3>Why Synthetic Urdu Speech Needs a Reality Check?</h3><span class="by">Scientia Magazine · November 8, 2026</span></span></a>
         <a class="pc rv" href="https://www.paradigmshift.com.pk/rea/" target="_blank" rel="noopener"><span class="im"><img src="https://www.paradigmshift.com.pk/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-26-at-6.32.10-PM-768x432.webp" alt="" loading="lazy"></span><span class="tx"><h3>An AI Did That: REA and the October 2026 Reverse-Engineering Wave</h3><span class="by">Paradigm Shift · October 27, 2026</span></span></a>
         <a class="pc rv" href="https://www.paradigmshift.com.pk/destruction-of-books/" target="_blank" rel="noopener"><span class="im"><img src="https://www.paradigmshift.com.pk/wp-content/uploads/2026/10/destruction-of-books-768x432.webp" alt="" loading="lazy"></span><span class="tx"><h3>From Archives to Training Sets: The Real Cost of the Destruction of Books</h3><span class="by">Paradigm Shift · October 30, 2026</span></span></a>
+        <a class="pc rv" href="https://www.paradigmshift.com.pk/sinking-ground-pakistan/" target="_blank" rel="noopener"><span class="im"><img src="https://www.paradigmshift.com.pk/wp-content/uploads/2026/11/sinking-ground-pakistan-768x432.webp" alt="" loading="lazy"></span><span class="tx"><h3>Mapping the Sinking Ground: How Remote Sensing Can Protect Infrastructure in Pakistan</h3><span class="by">Paradigm Shift · November 8, 2026</span></span></a>
+        <a class="pc rv" href="https://www.paradigmshift.com.pk/binance-heist-2026/" target="_blank" rel="noopener"><span class="im"><img src="https://www.paradigmshift.com.pk/wp-content/uploads/2026/12/binance-heist-2026-768x432.webp" alt="" loading="lazy"></span><span class="tx"><h3>Stealing a Nation’s Budget: What the $6.3B Binance Heist Tells Us About State-Run Cybercrime</h3><span class="by">Paradigm Shift · December 8, 2026</span></span></a>
+        <a class="pc rv" href="https://www.paradigmshift.com.pk/gps-spoofing/" target="_blank" rel="noopener"><span class="im"><img src="https://www.paradigmshift.com.pk/wp-content/uploads/2026/12/gps-spoofing-768x432.webp" alt="" loading="lazy"></span><span class="tx"><h3>GPS Spoofing and South Asia’s Unspoken Airspace Risk</h3><span class="by">Paradigm Shift · December 9, 2026</span></span></a>
       </div>
       <p class="aside rv">All articles on <a href="https://www.paradigmshift.com.pk/author/inayat-arshad/" target="_blank" rel="noopener">Paradigm Shift ↗</a></p>
     </div>
@@ -1028,23 +1030,23 @@
     <div class="wrap">
       <div class="s-head rv"><p class="s-num"><b>06</b> — Skills</p><h2>Tools of <em>the trade</em></h2></div>
       <div class="grid3">
-        <div class="col rv"><p class="lc-eyebrow">Communications &amp; networking</p>
-          <ul class="tags"><li>TCP/IP &amp; network protocols</li><li>BLE mesh</li><li>LoRa</li><li>Wi-Fi</li><li>5G fundamentals</li><li>Store-and-forward, delay-tolerant messaging</li><li>Bandwidth-constrained links</li><li>JPEG2000 for SDR downlink</li><li>Wireshark</li><li>Nmap</li><li>ESP32 telemetry</li><li>GPS spoofing &amp; integrity faults</li><li>Ed25519 signing</li></ul></div>
-        <div class="col rv"><p class="lc-eyebrow">Distributed &amp; edge intelligence</p>
-          <ul class="tags"><li>Federated learning</li><li>Byzantine-resilient aggregation</li><li>Non-IID clients</li><li>ONNX</li><li>TensorRT</li><li>Jetson Nano</li><li>Jetson AGX Orin</li><li>Data-parallel training</li><li>FPGA · Vitis HLS</li><li>Zynq UltraScale+</li><li>Linux &amp; Bash</li></ul></div>
-        <div class="col rv"><p class="lc-eyebrow">Data science &amp; machine learning</p>
-          <ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>NumPy · Pandas</li><li>SHAP · TreeSHAP</li><li>Integrated Gradients</li><li>Surrogate models</li><li>LSTM · Transformers</li><li>ARIMA · Prophet</li><li>SQL · PostgreSQL</li><li>Grafana</li></ul></div>
+        <div class="col rv"><p class="lc-eyebrow">Programming &amp; software engineering</p>
+          <ul class="tags"><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>C · C++</li><li>FastAPI</li><li>Next.js</li><li>Node.js</li><li>REST &amp; WebSocket APIs</li><li>PostgreSQL</li><li>pytest</li><li>Git</li><li>Docker</li><li>Apache Kafka</li></ul></div>
+        <div class="col rv"><p class="lc-eyebrow">NLP &amp; machine learning</p>
+          <ul class="tags"><li>PyTorch</li><li>Hugging Face Transformers</li><li>LangGraph</li><li>LangChain</li><li>Retrieval-augmented generation</li><li>Multi-agent systems</li><li>Speech models (MMS)</li><li>Explainable AI (SHAP, LIME)</li><li>Corpus annotation design</li><li>Inter-annotator agreement</li></ul></div>
+        <div class="col rv"><p class="lc-eyebrow">Data, visualisation &amp; languages</p>
+          <ul class="tags"><li>Pandas</li><li>NumPy</li><li>Plotly</li><li>Power BI</li><li>Tableau</li><li>Grafana</li><li>Urdu · native</li><li>Punjabi · native</li><li>English · IELTS 8.0 (C1)</li><li>Spanish · A1, learning</li></ul></div>
       </div>
       <div class="certs rv">
         <p class="lc-eyebrow">Certifications</p>
         <ol>
-          <li><span>5G for Everyone</span><i>Qualcomm Wireless Academy · Jan 2025</i></li>
-          <li><span>IoT Wireless &amp; Cloud Computing Emerging Technologies</span><i>Yonsei University · May 2024</i></li>
-          <li><span>CompTIA Security+ (SY0-701)</span><i>CompTIA · Oct 2025</i></li>
-          <li><span>Data Science Specialization</span><i>Johns Hopkins University · May 2025</i></li>
-          <li><span>Mathematics for Machine Learning</span><i>Imperial College London · Nov 2024</i></li>
+          <li><span>Natural Language Processing</span><i>Stanford School of Engineering · DeepLearning.AI</i></li>
+          <li><span>Data Science Specialization</span><i>Johns Hopkins University · Coursera</i></li>
+          <li><span>Mathematics for Machine Learning</span><i>Imperial College London · Coursera</i></li>
+          <li><span>Ethical AI for Research and Innovation</span><i>University of Cambridge</i></li>
+          <li><span>Aspire Leaders Program</span><i>Aspire Institute</i></li>
         </ol>
-        <a class="ib" href="https://drive.google.com/file/d/1D-G0IUFl3bLJKoHd8Z13H683bfTO5QPN/view?usp=sharing" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/></svg>All certificates</a>
+        <a class="ib" href="https://drive.google.com/file/d/1DLSmwaLzzj71KGKI7cA-4Y3F8Q2_OzO5/view" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/></svg>Certificates &amp; letters</a>
       </div>
     </div>
   </section>
@@ -1055,14 +1057,19 @@
       <div class="s-head rv"><p class="s-num"><b>07</b> — Beyond the lab</p><h2>Hackathons, travel <em>&amp; leadership</em></h2></div>
       <div class="grid3">
         <div class="col rv"><p class="lc-eyebrow">International</p>
-          <h4>KAIST EE Visit Camp</h4><p>Daejeon, South Korea · Aug 2025. Full sponsorship, selected from thousands of applicants worldwide. <a href="https://drive.google.com/file/d/18vZL2Df6LXk1tbuNV9kqdGcNr0nj5OFl/view?usp=sharing" target="_blank" rel="noopener">Certificate ↗</a></p>
-          <h4>KAUST Academy</h4><p>Saudi Arabia · Nov 2025. Represented PIEAS at the workshop on Distributed Training in the Era of Large Models. <a href="https://drive.google.com/file/d/1dckIjxXmMefYCFTgO3BKWAiMXGvmjSFC/view?usp=sharing" target="_blank" rel="noopener">Certificate ↗</a></p></div>
-        <div class="col rv"><p class="lc-eyebrow">Hackathons &amp; conferences</p>
-          <h4>Junction 2026: European Tech Renaissance</h4><p>Espoo, Finland · Nov 2026</p>
-          <h4>FortyGuard Hackathon ’26</h4><p>Represented NAECO Blue</p>
-          <h4>ICAAD 2026</h4><p>International Conference on AI Across Disciplines, Selçuk University, Türkiye · Oct 2026</p></div>
-        <div class="col rv"><p class="lc-eyebrow">Leadership &amp; recognition</p>
-          <ul class="plain"><li>Led a 30-person applied AI department</li><li>Rotary Club, Area Fellowship Coordinator (2024–26)</li><li>IEEE Women in Engineering, Coordinator (2024–25)</li><li>PIEAS Blood Donors Society, Vice President (2023–24)</li><li>National Talent Recognition Award, Prime Minister’s House</li><li>Gold Medal, SSC · ICAP “Outstanding Performance” award</li><li>Certificate of Appreciation, AI Community of Pakistan</li></ul></div>
+          <h4>ICAAD 2026</h4><p>Selçuk University, Konya, Türkiye · Oct 2026. Presented LinguaParity, on how unequally multilingual AI gives access to information.</p>
+          <h4>KAIST EE Visit Camp</h4><p>Daejeon, South Korea. Full sponsorship to attend the School of Electrical Engineering’s international camp. <a href="https://drive.google.com/file/d/18vZL2Df6LXk1tbuNV9kqdGcNr0nj5OFl/view?usp=sharing" target="_blank" rel="noopener">Certificate ↗</a></p>
+          <h4>KAUST Distributed Training Workshop</h4><p>Thuwal, Saudi Arabia · Nov 2025. Represented PIEAS; multi-GPU data parallelism and the Shaheen III supercomputer. <a href="https://drive.google.com/file/d/1dckIjxXmMefYCFTgO3BKWAiMXGvmjSFC/view?usp=sharing" target="_blank" rel="noopener">Certificate ↗</a></p></div>
+        <div class="col rv"><p class="lc-eyebrow">Hackathons &amp; honours</p>
+          <h4>NeuroLogic ’26 Global NLP Datathon</h4><p>Top 25 of 250+ teams in multilingual toxicity detection, using <a href="https://research-gap-engine.vercel.app" target="_blank" rel="noopener">Lacuna</a> to choose which languages to transfer from · Apr 2026</p>
+          <h4>Junction 2026: European Tech Renaissance</h4><p>Espoo, Finland · Nov 2026. Selected participant, Team Sirens.</p>
+          <h4>FortyGuard Hackathon ’26</h4><p>A Temperature API prototype that maps urban hotspots and suggests shade locations.</p>
+          <ul class="plain"><li>Intern of the Year, Siber Koza, NASTP (2025)</li><li>National Talent Recognition Award, Prime Minister’s House, and the PM’s Laptop Award (2024)</li><li>Gold Medal, SSC examinations (2021)</li></ul></div>
+        <div class="col rv"><p class="lc-eyebrow">Leadership &amp; community</p>
+          <h4>IEEE Women in Engineering, PIEAS</h4><p>Coordinator, 2024–25. Seminars and coding workshops for 120+ students, and mentoring that brought junior students, especially women, into computer science.</p>
+          <h4>Rotary Club</h4><p>Area Fellowship Coordinator, 2024–26. Polio-eradication campaigns, and a public talk on making AI useful for speakers of regional languages.</p>
+          <h4>Islamabad Book Readers Club</h4><p>Events and Venue Coordinator, 2025 – present.</p>
+          <h4>PIEAS Sportics Society</h4><p>Head of Hosting and Women’s Cricket Captain, 2023–24.</p></div>
       </div>
     </div>
   </section>
@@ -1075,7 +1082,7 @@
         <div>
           <p class="lc-eyebrow">Reading</p>
           <h3>My library</h3>
-          <p>A member of the Islamabad Readers Book Club. These are books I have read, from Plato to Pressfield; open any of them for its main theme and what I took from it.</p>
+          <p>A member of the Islamabad Book Readers Club. These are books I have read, from Plato to Pressfield; open any of them for its main theme and what I took from it.</p>
           <a class="enter" id="lib-link" href="#library">Enter my library <span>→</span></a>
           <p class="creative">Creative work with Greek philosophy and literature: <a href="https://european-philosophy.vercel.app" target="_blank" rel="noopener">European Philosophy</a> · <a href="https://eternity-twin-nlp.vercel.app/brain" target="_blank" rel="noopener">Eternity Twin</a></p>
         </div>
@@ -1092,7 +1099,7 @@
         <div>
           <p class="s-num rv"><b>09</b> — Contact</p>
           <h2 class="big rv">Let’s <em>talk.</em></h2>
-          <p class="c-lede rv">Open to research collaborations, graduate study and work on communications, edge intelligence and trustworthy data systems.</p>
+          <p class="c-lede rv">Open to research collaborations and graduate study in multilingual NLP, speech and trustworthy AI.</p>
           <div class="links rv"><a href="mailto:enayyat156@gmail.com"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>enayyat156@gmail.com</a></div>
           <div class="chips rv">
             <a class="chip" href="https://github.com/inayatarshad/" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>GitHub</a>
@@ -1442,98 +1449,76 @@ requestAnimationFrame(frame);
   const S = b => `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet">${b}</svg>`;
   const T = (x, y, s, a = 'middle') => `<text x="${x}" y="${y}" text-anchor="${a}">${s}</text>`;
   const art = {
-    fl() {
+    rag() {
       let b = '';
-      const gx = 200, gy = 248;
-      b += `<path class="k" d="M${gx-18} ${gy}a18 18 0 0 1 36 0z"/><path class="k" d="M${gx} ${gy}v22M${gx-14} 270h28"/>`;
-      b += `<circle class="f" cx="${gx}" cy="${gy}" r="40"/><circle class="f" cx="${gx}" cy="${gy}" r="70" stroke-dasharray="2 4"/>`;
-      b += `<path class="f" d="M30 250A170 170 0 0 1 370 250" stroke-dasharray="1 5"/>`;
-      const bad = [2, 5];
-      for (let i = 0; i < 7; i++) {
-        const a = Math.PI * (1.08 + i * 0.84 / 6), x = gx + Math.cos(a) * 172, y = gy + Math.sin(a) * 172;
-        const f = bad.includes(i);
-        b += `<line class="${f ? 'e' : 'k'} flow" x1="${x}" y1="${y}" x2="${gx}" y2="${gy - 18}" opacity="${f ? .8 : .45}"/>`;
-        b += `<g transform="translate(${x} ${y}) rotate(${a * 180 / Math.PI + 90})">` +
-             `<rect x="-5" y="-5" width="10" height="10" class="${f ? 'ef' : 'kf'}"/>` +
-             `<path class="${f ? 'e' : 'k'}" d="M-22 0h14M8 0h14M-22 -4h14v8h-14zM8 -4h14v8h-14z"/></g>`;
-        if (f) b += T(x, y - 18, 'faulty');
-      }
-      b += T(gx, 292, 'ground station · robust aggregate');
-      b += T(20, 24, 'Jetson nodes as satellites', 'start');
-      return S(b);
-    },
-    mesh() {
-      let b = '';
-      const P = [[52, 190], [128, 120], [206, 176], [282, 104]], G = [352, 150];
-      const extra = [[90, 250], [170, 60], [240, 250], [320, 230], [60, 80]];
-      extra.forEach(([x, y]) => { b += `<circle class="f" cx="${x}" cy="${y}" r="4"/>`; });
-      P.forEach(([x, y], i) => { extra.forEach(([u, v]) => { if (Math.hypot(u - x, v - y) < 115) b += `<line class="f" x1="${x}" y1="${y}" x2="${u}" y2="${v}"/>`; }); });
-      for (let i = 0; i < P.length; i++) {
-        const [x, y] = P[i], [nx, ny] = P[i + 1] || G;
-        b += `<line class="k flow" x1="${x}" y1="${y}" x2="${nx}" y2="${ny}"/>`;
-        b += `<circle class="f" cx="${x}" cy="${y}" r="${46}" stroke-dasharray="2 3"/>`;
-      }
+      const cx = 200, cy = 150, N = ['route', 'retrieve', 'grade', 'rewrite', 'web', 'draft', 'verify', 'clarify', 'answer'];
+      const P = N.map((n, i) => { const a = -Math.PI / 2 + i / 9 * Math.PI * 2; return [cx + Math.cos(a) * 112, cy + Math.sin(a) * 90]; });
+      b += `<ellipse class="f" cx="${cx}" cy="${cy}" rx="112" ry="90" stroke-dasharray="1 4"/>`;
+      const L = (i, j, c) => `<line class="${c}" x1="${P[i][0]}" y1="${P[i][1]}" x2="${P[j][0]}" y2="${P[j][1]}"/>`;
+      [[0,1],[1,2],[2,5],[5,6],[6,8],[0,7],[2,4],[4,5]].forEach(([i, j]) => { b += L(i, j, 'k flow'); });
+      b += L(2, 3, 'e flow') + L(3, 1, 'e flow') + L(6, 5, 'e');
       P.forEach(([x, y], i) => {
-        b += `<rect x="${x - 9}" y="${y - 16}" width="18" height="32" rx="3" fill="#F3F1ED" class="k"/><path class="k" d="M${x - 4} ${y + 11}h8"/>`;
-        b += T(x, y + 32, i === 0 ? 'SOS · origin' : `hop ${i}`);
+        const v = i === 6;
+        b += `<circle cx="${x}" cy="${y}" r="10" style="fill:#F3F1ED" class="${v ? 'e' : 'k'}"/><circle cx="${x}" cy="${y}" r="3" class="${v ? 'ef' : 'kf'}"/>`;
+        const dx = x - cx, side = Math.abs(dx) < 50 ? 'middle' : dx > 0 ? 'start' : 'end';
+        b += T(x + (side === 'start' ? 16 : side === 'end' ? -16 : 0), side === 'middle' ? (y < cy ? y - 16 : y + 22) : y + 3, N[i], side);
       });
-      b += `<path class="k" d="M${G[0] - 18} ${G[1] + 6}a10 10 0 0 1 4 -18a13 13 0 0 1 24 -2a9 9 0 0 1 8 20z" fill="#F3F1ED"/>`;
-      b += T(G[0], G[1] + 26, 'gateway');
-      const path = 'M' + P.map(p => p.join(' ')).join(' L') + ' L' + G.join(' ');
-      b += `<circle r="4" class="ef"><animateMotion dur="4.8s" repeatCount="indefinite" path="${path}"/></circle>`;
-      b += T(20, 24, 'BLE · store-and-forward · Ed25519', 'start');
+      b += T(200, 286, 'no evidence, no answer');
+      b += T(20, 24, 'nine agents · one evidence trail', 'start');
       return S(b);
     },
-    tree() {
+    gaps() {
       let b = '';
-      const N = [[110, 60], [62, 130], [158, 130], [38, 205], [86, 205], [134, 205], [182, 205]];
-      const E = [[0, 1], [0, 2], [1, 3], [1, 4], [2, 5], [2, 6]], hot = [0, 2, 5];
-      E.forEach(([a, c]) => { const h = hot.includes(a) && hot.includes(c); b += `<line class="${h ? 'e' : 'k'}" x1="${N[a][0]}" y1="${N[a][1]}" x2="${N[c][0]}" y2="${N[c][1]}"/>`; });
-      N.forEach(([x, y], i) => { b += i < 3 ? `<rect x="${x - 16}" y="${y - 9}" width="32" height="18" fill="#F3F1ED" class="${hot.includes(i) ? 'e' : 'k'}"/>` : `<circle cx="${x}" cy="${y}" r="5" class="${i === 5 ? 'ef' : 'kf'}"/>`; });
-      b += T(110, 63, 'vel_y'); b += T(62, 133, '…'); b += T(158, 133, 'rng_f');
-      b += T(134, 228, 'advance'); b += T(110, 30, 'surrogate rule');
-      const F = [['vel_y', .25], ['range_front', -.19], ['battery', .16]];
-      const ax = 318;
-      b += `<line class="k" x1="${ax}" y1="80" x2="${ax}" y2="200"/>`;
-      F.forEach(([n, v], i) => {
-        const y = 100 + i * 38, w = v * 260;
-        b += `<rect x="${Math.min(ax, ax + w)}" y="${y}" width="${Math.abs(w)}" height="12" class="${v > 0 ? 'ef' : 'kf'}" opacity="${v > 0 ? .85 : .75}"/>`;
-        b += T(ax, y - 5, `${n} ${v > 0 ? '+' : '−'}${Math.abs(v).toFixed(2)}`);
-      });
-      b += T(318, 60, 'SHAP-lite · top 3');
-      b += T(200, 286, '< 50 ms per decision');
-      return S(b);
-    },
-    overlap() {
-      let b = '';
-      const L = [100, 86, 70, 58, 44], R = [96, 80, 66, 50, 40];
-      const map = [0, 2, 1, 4, -1]; // rank on the right after zero-padding; -1 = dropped
-      const lx = 60, rx = 240, y0 = 70, dy = 34;
-      L.forEach((w, i) => { b += `<rect x="${lx}" y="${y0 + i * dy}" width="${w}" height="12" class="${map[i] < 0 ? 'ef' : 'kf'}" opacity=".8"/>`; });
-      R.forEach((w, i) => { b += `<rect x="${rx}" y="${y0 + i * dy}" width="${w}" height="12" class="${i === 3 ? 'ef' : 'kf'}" opacity="${i === 3 ? .8 : .55}"/>`; });
-      map.forEach((j, i) => {
-        if (j < 0) { b += `<path class="e" d="M${lx + L[i] + 6} ${y0 + i * dy + 6} h22" stroke-dasharray="2 3"/>`; return; }
-        b += `<path class="k" opacity=".5" d="M${lx + L[i] + 6} ${y0 + i * dy + 6} C${lx + L[i] + 50} ${y0 + i * dy + 6} ${rx - 40} ${y0 + j * dy + 6} ${rx - 6} ${y0 + j * dy + 6}"/>`;
-      });
-      b += T(lx, 52, 'original · top 5', 'start'); b += T(rx, 52, 'zero-padded · top 5', 'start');
-      b += T(200, 268, 'overlap 0.62 · same verdict');
-      b += T(20, 24, 'TreeSHAP · attribution stability', 'start');
-      return S(b);
-    },
-    agents() {
-      let b = '';
-      const cx = 200, cy = 152;
-      for (let i = 0; i < 28; i++) { const a = i / 28 * Math.PI * 2, x = cx + Math.cos(a) * 118, y = cy + Math.sin(a) * 108; b += `<circle cx="${x}" cy="${y}" r="2.6" class="kf" opacity=".7"/>`; }
-      b += `<ellipse class="f" cx="${cx}" cy="${cy}" rx="118" ry="108" stroke-dasharray="1 4"/>`;
-      for (let k = 0; k < 4; k++) {
-        const a = k / 4 * Math.PI * 2 + Math.PI / 4, x = cx + Math.cos(a) * 62, y = cy + Math.sin(a) * 56;
-        b += `<line class="k" x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"/>`;
-        for (let t = 0; t < 7; t++) { const at = (k * 7 + t) / 28 * Math.PI * 2 + .2; b += `<line class="f ${t % 3 === 0 ? 'flow' : ''}" x1="${x}" y1="${y}" x2="${cx + Math.cos(at) * 118}" y2="${cy + Math.sin(at) * 108}"/>`; }
-        b += `<circle cx="${x}" cy="${y}" r="9" fill="#F3F1ED" class="k"/><circle cx="${x}" cy="${y}" r="2.5" class="kf"/>`;
+      const X = 92, Y = 56, c = 17, W = 16, H = 11, rnd = n => { const v = Math.sin(n * 127.1) * 43758.5453; return v - Math.floor(v); };
+      const gap = ['11,7', '8,9', '13,5'];
+      for (let r = 0; r < H; r++) for (let q = 0; q < W; q++) {
+        const d = Math.max(0, 1 - r / H * .85 - q / W * .55) * (.45 + rnd(r * 31 + q) * .75), g = gap.includes(q + ',' + r);
+        b += `<rect class="f" x="${X + q * c}" y="${Y + r * c}" width="${c - 3}" height="${c - 3}"/>`;
+        if (g) b += `<rect class="e" x="${X + q * c - 2}" y="${Y + r * c - 2}" width="${c + 1}" height="${c + 1}"/><circle class="ef" cx="${X + q * c + 7}" cy="${Y + r * c + 7}" r="2.4"/>`;
+        else if (d > .06) b += `<rect class="kf" x="${X + q * c}" y="${Y + r * c}" width="${c - 3}" height="${c - 3}" opacity="${Math.min(.85, d).toFixed(2)}"/>`;
       }
-      b += `<circle cx="${cx}" cy="${cy}" r="15" class="e" fill="#F3F1ED"/><circle cx="${cx}" cy="${cy}" r="4" class="ef"/>`;
-      b += T(cx, cy + 32, 'supervisor');
-      b += T(20, 24, '4 agents · 28 tools', 'start');
+      b += T(X - 10, Y + 11, 'English', 'end') + T(X - 10, Y + 5 * c + 11, 'Urdu', 'end') + T(X - 10, Y + 10 * c + 11, '…', 'end');
+      b += T(X + W * c / 2, Y + H * c + 16, 'tasks →');
+      b += T(200, 286, 'dark: studied · orange: open question');
+      b += T(20, 24, 'language × task matrix · illustrative', 'start');
+      return S(b);
+    },
+    morph() {
+      let b = '';
+      const base = 226, k = 3.4, D = [['random split', 43.6, 'kf', 110], ['unseen lemmas', 27.4, 'ef', 200]];
+      b += `<line class="k" x1="60" y1="${base}" x2="340" y2="${base}"/>`;
+      [10, 20, 30, 40].forEach(v => { b += `<line class="f" x1="60" y1="${base - v * k}" x2="340" y2="${base - v * k}" stroke-dasharray="1 4"/>` + T(52, base - v * k + 3, v, 'end'); });
+      D.forEach(([n, v, c, x]) => { b += `<rect class="${c}" x="${x - 22}" y="${base - v * k}" width="44" height="${v * k}" opacity=".85"/>` + T(x, base - v * k - 8, v + '%') + T(x, base + 16, n); });
+      b += `<path class="e" d="M250 ${base - 43.6 * k}h12M256 ${base - 43.6 * k}V${base - 27.4 * k}M250 ${base - 27.4 * k}h12"/>` + T(270, base - 35 * k, '−16.2 points', 'start');
+      b += T(200, 286, 'recall is not generalisation');
+      b += T(20, 24, 'Turkish inflection · same network', 'start');
+      return S(b);
+    },
+    clinic() {
+      let b = '';
+      const B = [[40, 60, 'patients'], [160, 60, 'appointments'], [280, 60, 'locations'], [40, 178, 'call logs'], [160, 178, 'invoices'], [280, 178, 'staff roles']];
+      const w = 82, h = 62, mid = i => [B[i][0] + w / 2, B[i][1] + h / 2];
+      [[0,1,'k'],[1,2,'k'],[1,4,'k'],[2,5,'k'],[4,2,'k'],[3,0,'e'],[3,1,'e']].forEach(([i, j, c]) => { const p = mid(i), q = mid(j); b += `<line class="${c} flow" x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}"/>`; });
+      B.forEach(([x, y, n], i) => {
+        const o = i === 3;
+        b += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:#F3F1ED" class="${o ? 'e' : 'k'}"/><path class="${o ? 'e' : 'k'}" d="M${x} ${y + 18}h${w}"/>` + T(x + w / 2, y + 12, n);
+        for (let r = 0; r < 3; r++) b += `<circle class="${o ? 'ef' : 'kf'}" cx="${x + 10}" cy="${y + 28 + r * 11}" r="1.6"/><path class="f" d="M${x + 18} ${y + 28 + r * 11}h${46 - r * 9}"/>`;
+      });
+      b += T(200, 286, 'voice bookings land in the same records');
+      b += T(20, 24, 'PostgreSQL · 6 of 11 tables, simplified', 'start');
+      return S(b);
+    },
+    fusion() {
+      let b = '';
+      const x0 = 150, w = 200, R = [['all inputs', 100, 'kf'], ['no audio', 98, 'kf'], ['no vision', 96, 'kf'], ['no audio, vision', 96, 'kf'], ['no text', 35, 'ef']];
+      R.forEach(([n, v, c], i) => {
+        const y = 62 + i * 38;
+        b += T(x0 - 10, y + 11, n, 'end') + `<rect class="f" x="${x0}" y="${y}" width="${w}" height="16"/><rect class="${c}" x="${x0}" y="${y}" width="${v / 100 * w}" height="16" opacity=".85"/>`;
+        b += T(x0 + w + 8, y + 11, v + '%', 'start');
+      });
+      b += `<line class="k" x1="${x0}" y1="52" x2="${x0}" y2="240"/>`;
+      b += T(200, 286, 'lowest value across four models');
+      b += T(20, 24, 'skill kept above chance', 'start');
       return S(b);
     },
   };
