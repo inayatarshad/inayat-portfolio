@@ -490,6 +490,17 @@
     .press .pc:last-child .im{flex:1.25;aspect-ratio:auto;min-height:100%}
     .press .pc:last-child .tx{flex:1;justify-content:center;padding:30px}
   }
+  /* the still life: flower-hero.html, embedded untouched, hung behind the quote */
+  .flora{padding:clamp(20px,4vh,48px) clamp(14px,3vw,48px)}
+  .flora-frame{position:relative;height:min(84svh,860px);overflow:hidden;border-radius:26px;background:#14110f;display:grid;place-items:center;
+    box-shadow:0 40px 70px -40px rgba(35,37,58,.6),-8px -8px 20px rgba(255,255,255,.7)}
+  .flora-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .flora .quote{position:relative;z-index:1;pointer-events:none;border:0;background:none;padding:clamp(50px,9vh,110px) clamp(24px,7vw,120px)}
+  .flora .quote::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(closest-side,rgba(16,13,11,.86),rgba(16,13,11,.74) 60%,transparent)}
+  .flora .quote blockquote{color:#F6F0E4;text-shadow:0 1px 18px rgba(0,0,0,.6)}
+  .flora .quote blockquote em{color:#FFC9A8;white-space:nowrap}
+  .flora .quote figcaption{color:rgba(246,240,228,.86)}
+  @media (max-width:560px){.flora-frame{height:72svh;border-radius:20px}}
   /* ============ library (from handoff) ============ */
 .library{font-family:var(--text)}
 .library,.reader,.mini-shelf{
@@ -735,7 +746,9 @@ body:has(.library:not([hidden])) .gnav{display:none}
   </section>
 
   <!-- ——— quote ——— -->
-  <section class="s band" id="quote"><div class="wrap"><figure class="quote rv">
+  <section class="s band flora" id="quote"><div class="flora-frame">
+    <iframe src="flower-hero.html" title="" aria-hidden="true" tabindex="-1" loading="lazy"></iframe>
+    <figure class="quote rv">
         <blockquote>“In God we trust; all others must <em>bring data</em>.”</blockquote>
         <figcaption>— W. Edwards Deming</figcaption>
       </figure></div></section>
@@ -1836,6 +1849,54 @@ requestAnimationFrame(frame);
     gl.uniform2f(uR,c.width,c.height);gl.uniform1f(uT,(now-t0)/1000*(reduce?.1:1));gl.uniform1f(uS,scrollY);
     gl.drawArrays(gl.TRIANGLES,0,3);
   })(t0);
+})();
+</script>
+<script>
+/* four seconds of birdsong, synthesised: no audio file. It plays two seconds after the
+   butterfly painting scrolls into view, and again each time the visitor leaves and comes back. Browsers hold sound back until the visitor has clicked,
+   tapped or pressed a key somewhere on the page; if they have not, it waits for that while the
+   painting is still in view. */
+(() => {
+  const AC = window.AudioContext || window.webkitAudioContext, frame = document.querySelector('.flora-frame');
+  if (!AC || !frame) return;
+  const score = (ac, t0) => {
+    const out = ac.createGain(); out.gain.value = 2.2;
+    const echo = ac.createDelay(1), wet = ac.createGain(); echo.delayTime.value = .13; wet.gain.value = .16;
+    out.connect(ac.destination); out.connect(echo); echo.connect(wet); wet.connect(ac.destination);
+    const chirp = (at, dur, f0, f1, f2, vol, pan) => {
+      const o = ac.createOscillator(), g = ac.createGain(), t = t0 + at;
+      o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + dur * .45); o.frequency.exponentialRampToValueAtTime(f2, t + dur);
+      g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + dur * .25); g.gain.exponentialRampToValueAtTime(.0001, t + dur);
+      let end = g; if (ac.createStereoPanner) { end = ac.createStereoPanner(); end.pan.value = pan; g.connect(end); }
+      o.connect(g); end.connect(out); o.start(t); o.stop(t + dur + .02);
+    };
+    [0, .16, .32].forEach((d, i) => chirp(.1 + d, .11, 3000 + i * 160, 4300 + i * 180, 3500, .16, -.45));
+    chirp(.86, .24, 2500, 3900, 2900, .13, .5); chirp(1.14, .17, 3300, 4500, 3700, .11, .5);
+    for (let i = 0; i < 7; i++) chirp(1.6 + i * .07, .055, 4100, 4900 - i * 70, 3900, .1, -.25);
+    chirp(2.3, .2, 2700, 4100, 3100, .12, .45); chirp(2.55, .13, 3600, 4700, 4000, .1, .45);
+    [0, .15, .3, .5].forEach((d, i) => chirp(2.95 + d, .1, 3200 + i * 120, 4500, 3300, .12 - i * .022, -.4));
+    return out;
+  };
+  window.__song = { score, plays: 0 };   /* lets the sound be rendered offline when testing */
+  let ac, played = false;
+  const play = () => { played = true; window.__song.plays++; score(ac, ac.currentTime + .05); };
+  const start = async () => { ac = ac || new AC(); if (ac.state !== 'running') await Promise.race([ac.resume(), new Promise(r => setTimeout(r, 400))]).catch(() => {}); return ac.state === 'running'; };
+  const WAIT = 2000, ua = navigator.userActivation;
+  let since = 0, busy = false;   /* since: when the painting came into view, 0 while it is not */
+  const attempt = async () => {
+    if (played || busy || !since || document.hidden || performance.now() - since < WAIT) return;
+    busy = true;
+    if (await start() && since && !played) play();
+    busy = false;
+  };
+  new IntersectionObserver(es => {
+    const r = es[es.length - 1].intersectionRatio;
+    if (r < .45) since = 0; else if (!since) since = performance.now();
+    if (r === 0) played = false;   /* fully out of view: ready to sing again on return */
+  }, { threshold: [0, .45] }).observe(frame);
+  /* any earlier click or key unlocks sound, so it can start by itself on arrival */
+  ['pointerup', 'keydown'].forEach(n => addEventListener(n, () => { if (!played) start().then(attempt); }));
+  setInterval(() => { if (!ua || ua.hasBeenActive || !ac || ac.state === 'running') attempt(); }, 200);
 })();
 </script>
 </body>
