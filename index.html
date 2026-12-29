@@ -693,7 +693,7 @@ body:has(.library:not([hidden])) .gnav{display:none}
     <div></div>
 
     <div class="title">
-      <div class="eyebrow">AI &amp; NLP Researcher · Software Engineer</div>
+      <div class="eyebrow">NLP Researcher · AI/ML &amp; Software Engineer</div>
       <h1>
         <span class="l"><span>Inayat</span></span>
         <span class="l"><span>Arshad<em>.</em></span></span>
@@ -922,9 +922,35 @@ body:has(.library:not([hidden])) .gnav{display:none}
       <div class="s-head rv"><p class="s-num"><b>04</b> — Selected projects</p><h2>Systems that <em>check their own answers</em></h2></div>
 
       <article class="proj rv">
+        <figure class="art" data-art="morph"></figure>
+        <div class="pt">
+          <p class="pi">P / 01 · PyTorch · UniMorph · Next.js</p>
+          <h3>MorphoLens: does morphology help on unseen words?</h3>
+          <p class="stack">Lemma-disjoint evaluation in five languages</p>
+          <p>A reproducible benchmark on UniMorph data for Urdu, Turkish, Romanian, Evenki and Chukchi. Under a random split, 97% of test lemmas had already appeared in training; on lemma-disjoint splits the same model fell from 43.6% to 27.4% accuracy in Turkish.</p>
+          <p>Representation matters too: feature-level tokenization, one token per morphological feature, beat a single tag token by 25.6 points in Turkish and 22.8 in Urdu on unseen lemmas (p &lt; 0.001). This work led to LinguaParity.</p>
+          <div class="metrics"><div><b>674,866</b><span>UniMorph triples</span></div><div><b>+25.6</b><span>points, Turkish</span></div><div><b>+22.8</b><span>points, Urdu</span></div></div>
+          <div class="acts"><a class="ib" href="https://morpholens-app.vercel.app" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg>Live</a><a class="ib" href="https://github.com/inayatarshad/morpholens_app" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
+        </div>
+      </article>
+
+      <article class="proj flip rv">
+        <figure class="art" data-art="twin"></figure>
+        <div class="pt">
+          <p class="pi">P / 02 · DeBERTa-v3 NLI · RoBERTa · WebGL</p>
+          <h3>Eternity Twin: when reasoning and output diverge</h3>
+          <p class="stack">Reasoning–output divergence in LLMs</p>
+          <p>Measures when a model’s stated reasoning does not match what it actually says, to test whether a readable explanation is also a faithful one. An NLI model looks for contradictions between the two texts, and an emotion classifier catches feelings that are masked rather than denied.</p>
+          <p>A 3D WebGL interface lets you walk through the evidence and shows uncertainty as a first-class signal, with full screen-reader parity (WCAG AA).</p>
+          <div class="metrics"><div><b>0.93</b><span>AUROC, masked feelings</span></div><div><b>0.53</b><span>word-overlap control</span></div><div><b>40</b><span>hand-labelled exchanges</span></div></div>
+          <div class="acts"><a class="ib" href="https://eternity-twin-nlp.vercel.app/brain" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg>Live</a></div>
+        </div>
+      </article>
+
+      <article class="proj rv">
         <figure class="art" data-art="rag"></figure>
         <div class="pt">
-          <p class="pi">P / 01 · Python · LangGraph · Chroma · Groq · Streamlit</p>
+          <p class="pi">P / 03 · Python · LangGraph · Chroma · Groq · Streamlit</p>
           <h3>Agentic RAG: retrieval that corrects itself</h3>
           <p class="stack">Hybrid search · claim verification · abstention</p>
           <p>Nine LangGraph agents answer questions from documents and check their own work. They retrieve evidence with hybrid dense and BM25 search, rewrite queries that fail or search the web, and fact-check every claim before replying.</p>
@@ -937,39 +963,13 @@ body:has(.library:not([hidden])) .gnav{display:none}
       <article class="proj flip rv">
         <figure class="art" data-art="gaps"></figure>
         <div class="pt">
-          <p class="pi">P / 02 · TypeScript · Next.js · Node.js</p>
+          <p class="pi">P / 04 · TypeScript · Next.js · Node.js</p>
           <h3>Lacuna: finding what NLP has not studied</h3>
           <p class="stack">Research gap and discovery engine</p>
           <p>Filters 130,930 ACL Anthology and OpenAlex records into 16,612 papers, with traceable metadata tags and BM25 search. A five-component score over the language × task matrix ranks the most under-researched pairings.</p>
           <p>Its findings guided our language choices for a top-25 finish among 250+ teams in the NeuroLogic ’26 Global NLP Datathon.</p>
           <div class="metrics"><div><b>16,612</b><span>papers mapped</span></div><div><b>79 × 26</b><span>languages × tasks</span></div><div><b>~250 ms</b><span>warm query latency</span></div></div>
           <div class="acts"><a class="ib" href="https://research-gap-engine.vercel.app" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg>Live</a><a class="ib" href="https://github.com/inayatarshad/research-gap_engine" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
-        </div>
-      </article>
-
-      <article class="proj rv">
-        <figure class="art" data-art="morph"></figure>
-        <div class="pt">
-          <p class="pi">P / 03 · PyTorch · UniMorph · Next.js</p>
-          <h3>MorphoLens: does morphology help on unseen words?</h3>
-          <p class="stack">Lemma-disjoint evaluation in five languages</p>
-          <p>A reproducible benchmark on UniMorph data for Urdu, Turkish, Romanian, Evenki and Chukchi. Under a random split, 97% of test lemmas had already appeared in training; on lemma-disjoint splits the same model fell from 43.6% to 27.4% accuracy in Turkish.</p>
-          <p>Representation matters too: one token per morphological feature beat a single tag token by 25.6 points in Turkish and 22.8 in Urdu on unseen lemmas (p &lt; 0.001). This work led to LinguaParity.</p>
-          <div class="metrics"><div><b>674,866</b><span>UniMorph triples</span></div><div><b>+25.6</b><span>points, Turkish</span></div><div><b>+22.8</b><span>points, Urdu</span></div></div>
-          <div class="acts"><a class="ib" href="https://morpholens-app.vercel.app" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg>Live</a><a class="ib" href="https://github.com/inayatarshad/morpholens_app" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
-        </div>
-      </article>
-
-      <article class="proj flip rv">
-        <figure class="art" data-art="clinic"></figure>
-        <div class="pt">
-          <p class="pi">P / 04 · Next.js · PostgreSQL · FastAPI · MediaPipe</p>
-          <h3>Dermiére Clinic OS: a multi-tenant clinic platform</h3>
-          <p class="stack">Data modelling · role-based access · on-device vision</p>
-          <p>An 11-table PostgreSQL data model for a clinic with several locations: role-based access, appointment and billing workflows, per-location invoice numbering and analytics. VYBERO voice bookings and call logs sync into the same patient and appointment records.</p>
-          <p>Face analysis for before/after previews runs on the device with self-hosted MediaPipe WASM, so face images and landmarks stay in the browser.</p>
-          <div class="metrics"><div><b>11</b><span>PostgreSQL tables</span></div><div><b>Voice</b><span>bookings via VYBERO</span></div><div><b>WASM</b><span>on-device face analysis</span></div></div>
-          <div class="acts"><a class="ib" href="https://dermiere-asthetics.vercel.app/vybero" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg>Live</a></div>
         </div>
       </article>
 
@@ -982,7 +982,20 @@ body:has(.library:not([hidden])) .gnav{display:none}
           <p>A reproducible pipeline that corrupts speech, text and visual inputs with 14 operators, including simulated speech-recognition errors, and measures how four fusion models hold up.</p>
           <p>Removing speech and vision together kept at least 96% of the models’ skill above chance. Removing text cut it to 35–40%, so these “multimodal” models rely almost entirely on text.</p>
           <div class="metrics"><div><b>14</b><span>corruption operators</span></div><div><b>96%</b><span>skill without audio + vision</span></div><div><b>35–40%</b><span>skill without text</span></div></div>
-          <div class="acts"><a class="ib" href="https://github.com/inayatarshad/Multimodal-Emotion-Recognition" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
+          <div class="acts"><a class="ib" href="https://multimodal-emotion-recognition-five.vercel.app" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg>Live</a><a class="ib" href="https://github.com/inayatarshad/Multimodal-Emotion-Recognition" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>Code</a></div>
+        </div>
+      </article>
+
+      <article class="proj flip rv">
+        <figure class="art" data-art="clinic"></figure>
+        <div class="pt">
+          <p class="pi">P / 06 · Next.js · PostgreSQL · FastAPI · MediaPipe</p>
+          <h3>Dermiére Clinic OS: a multi-tenant clinic platform</h3>
+          <p class="stack">Data modelling · role-based access · on-device vision</p>
+          <p>An 11-table PostgreSQL data model for a clinic with several locations: role-based access, appointment and billing workflows, per-location invoice numbering and analytics. VYBERO voice bookings and call logs sync into the same patient and appointment records.</p>
+          <p>Face analysis for before/after previews runs on the device with self-hosted MediaPipe WASM, so face images and landmarks stay in the browser.</p>
+          <div class="metrics"><div><b>11</b><span>PostgreSQL tables</span></div><div><b>Voice</b><span>bookings via VYBERO</span></div><div><b>WASM</b><span>on-device face analysis</span></div></div>
+          <div class="acts"><a class="ib" href="https://dermiere-asthetics.vercel.app/vybero" target="_blank" rel="noopener"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg>Live</a></div>
         </div>
       </article>
     </div>
@@ -1449,6 +1462,24 @@ requestAnimationFrame(frame);
   const S = b => `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet">${b}</svg>`;
   const T = (x, y, s, a = 'middle') => `<text x="${x}" y="${y}" text-anchor="${a}">${s}</text>`;
   const art = {
+    twin() {
+      let b = '', up = '', dn = '', gap = '';
+      const x0 = 50, x1 = 350, n = 60;
+      for (let i = 0; i <= n; i++) {
+        const t = i / n, x = x0 + (x1 - x0) * t, w = Math.sin(t * 11) * 9 + Math.sin(t * 23) * 3;
+        const d = t < .42 ? 0 : Math.pow((t - .42) / .58, 1.5) * 68;
+        const u = 150 + w - d, v = 150 + w * (1 - t * .7) + d;
+        up += `${i ? 'L' : 'M'}${x.toFixed(1)} ${u.toFixed(1)}`; dn += `${i ? 'L' : 'M'}${x.toFixed(1)} ${v.toFixed(1)}`;
+        if (i % 4 === 0 && d > 3) gap += `<line class="f" x1="${x}" y1="${u}" x2="${x}" y2="${v}" stroke-dasharray="2 3"/>`;
+      }
+      b += gap + `<path class="k" d="${up}"/><path class="e" d="${dn}"/>`;
+      const y = 150 + Math.sin(11 * .42) * 9;
+      b += `<circle class="f" cx="176" cy="${y}" r="16"/><circle class="kf" cx="176" cy="${y}" r="3"/>` + T(176, y - 26, 'divergence');
+      b += T(346, 62, 'what it reasoned', 'end') + T(346, 246, 'what it said', 'end');
+      b += T(200, 286, 'readable is not always faithful');
+      b += T(20, 24, 'stated reasoning vs output · illustrative', 'start');
+      return S(b);
+    },
     rag() {
       let b = '';
       const cx = 200, cy = 150, N = ['route', 'retrieve', 'grade', 'rewrite', 'web', 'draft', 'verify', 'clarify', 'answer'];
